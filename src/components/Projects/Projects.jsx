@@ -67,7 +67,8 @@ function Projects() {
         "Dio",
         "Firebase",
       ],
-      github: "https://github.com/Mikstephen",
+      github: "https://play.google.com/store/apps/details?id=rigzo.app",
+      linkLabel: "View on Playstore",
     },
 
     {
@@ -90,6 +91,7 @@ function Projects() {
         "REST API",
       ],
       github: "https://github.com/Mikstephen",
+      linkLabel: "View on GitHub",
     },
 
     {
@@ -110,6 +112,7 @@ function Projects() {
         "Mobile UI",
       ],
       github: "https://github.com/usetaskerly/mobileapp",
+      linkLabel: "View on GitHub",
     },
   ];
 
@@ -179,7 +182,7 @@ function Projects() {
                   rel="noreferrer"
                   className="project-link"
                 >
-                  View on GitHub →
+                  {project.linkLabel} →
                 </a>
 
               </div>
